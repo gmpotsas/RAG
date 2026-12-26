@@ -1,5 +1,5 @@
 """
-Achieves a RAG system : 1) Ingests and normalizes data from external sources (pdfs,txts).
+Achieves a RAG system : 1) Ingests  data from external sources (pdfs,txts).
                                              2) Chunks and embedds the data.
                                              3) Stores embeddings in vector store.
                                              4) Retrieves relevant documents based on user query.
